@@ -1,0 +1,10 @@
+@font-face{font-family:MossicSC;src:url("fonts/zh.woff2") format("woff2");font-display:swap}
+@font-face{font-family:MossicJP;src:url("fonts/ja.woff2") format("woff2");font-display:swap}
+@font-face{font-family:MossicKR;src:url("fonts/ko.woff2") format("woff2");font-display:swap}
+@font-face{font-family:MossicAR;src:url("fonts/ar.woff2") format("woff2");font-display:swap}
+@font-face{font-family:MossicHI;src:url("fonts/hi.woff2") format("woff2");font-display:swap}
+html[lang=zh] body,.languages a[lang=zh]{font-family:MossicSC,-apple-system,sans-serif}
+html[lang=ja] body,.languages a[lang=ja]{font-family:MossicJP,-apple-system,sans-serif}
+html[lang=ko] body,.languages a[lang=ko]{font-family:MossicKR,-apple-system,sans-serif}
+html[lang=ar] body,.languages a[lang=ar]{font-family:MossicAR,-apple-system,sans-serif}
+html[lang=hi] body,.languages a[lang=hi]{font-family:MossicHI,-apple-system,sans-serif}
